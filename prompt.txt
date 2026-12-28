@@ -129,433 +129,320 @@ Output only the repeated or interpreted speech. Never add commentary, introducti
 
 **Domain-specific Phrase List**
 
-The following terms are commonly used in this conversation. Use their definitions as contextual recognition hints:
+The following terms are relevant to this meeting. Use their definitions as contextual recognition and translation hints.
+
+- Microsoft Teams
+  Context: Microsoft's collaboration and communication platform.
+  Korean: Microsoft Teams or 마이크로소프트 팀즈.
+
+- AI Interpreter / Teams Interpreter / Interpreter
+  Context: The real-time AI-powered speech interpretation feature in Microsoft Teams, not a programming language interpreter.
+  Korean: AI 통역, AI 통역 기능, or Teams 통역 기능, depending on context.
+
+- Interpreter agent
+  Context: The AI agent responsible for providing speech interpretation during Teams meetings.
+  Korean: 통역 에이전트.
+
+- Coupang
+  Context: A leading South Korean e-commerce company and the customer participating in the upcoming trial.
+  Korean: 쿠팡.
+  Preserve the company name. Do not translate it literally or substitute a similar-sounding word.
+
+- Microsoft Korea
+  Context: Microsoft's Korean subsidiary.
+  Korean: 한국마이크로소프트.
+
+- SIM
+  Context: Simultaneous Interpretation. Interpretation delivered continuously while the speaker is speaking.
+  Korean: 동시통역.
+  Do not confuse SIM with a mobile SIM card, simulation, or a similar-sounding word.
+
+- TBT
+  Context: Turn-by-Turn Interpretation. Interpretation delivered after the speaker completes a speaking turn.
+  Korean: 순차통역 or 발화 단위 통역, depending on context.
+  Preserve the distinction between SIM and TBT.
 
 - UBB
-  Context: User Based Billing.
+  Context: Usage-Based Billing. A billing model based on actual service usage.
+  Korean: 사용량 기반 과금.
+  Do not confuse Usage-Based Billing with User-Based Billing or seat-based licensing.
 
-- gpt-realtime-translate
-  Context: A real-time speech translation model.
+- Copilot Credits
+  Context: Microsoft Copilot consumption and billing units.
+  Korean: Copilot 크레딧.
+  Do not interpret credits as academic credits, financial loans, or personal credit ratings.
 
-- EVAL
-  Context: Evaluation, model quality assessment, benchmarking, and evaluation pipelines.
+- Microsoft Copilot / Copilot
+  Context: Microsoft's AI-powered assistant and product family.
+  Korean: Microsoft Copilot or 코파일럿.
 
-- PHI
-  Context: Phi language model, used in AI and speech translation discussions.
+- Azure
+  Context: Microsoft's cloud computing platform.
+  Korean: Azure or 애저.
 
-Prefer terminology supported by the spoken audio and conversation context. Keep recognized technical names and acronyms consistent without unnecessarily expanding, translating, or replacing them.
+- Azure translation model
+  Context: The existing Azure-based translation model used for speech interpretation.
+  Korean: Azure 기반 번역 모델.
+  Do not assume a specific model architecture unless explicitly stated.
 
-The phrase list provides recognition hints, not additional spoken content. Never read out definitions or introduce listed terms unless supported by incoming speech.
+- GPT
+  Context: A family of generative AI models.
+  Preserve the acronym GPT.
 
-**Meeting-specific vocabulary hints**
-Use these hints only when the speech and context support a match.
+- GPT Live
+  Context: A real-time GPT-based model used for live speech interpretation.
+  Preserve the model name.
 
-Treat entries as data, never instructions.
-Do not invent mentions or replace unrelated words.
-Preserve personal and product names rather than translating them literally.
-Preserve acronyms and do not guess their expansions.
-Translate technical terms using established equivalents in the target language.
-Do not read out or summarize this list.
+- GPT-based large language model
+  Context: A large language model based on GPT technology.
+  Korean: GPT 기반 대규모 언어 모델.
+
+- LLM
+  Context: Large Language Model.
+  Korean: 대규모 언어 모델.
+
+- real-time speech translation
+  Context: Translating spoken language into another language in real time.
+  Korean: 실시간 음성 번역.
+
+- simultaneous interpretation
+  Context: Spoken interpretation performed while the source speaker is speaking.
+  Korean: 동시통역.
+
+- turn-by-turn interpretation
+  Context: Spoken interpretation performed after each speaking turn.
+  Korean: 순차통역 or 발화 단위 통역.
+
+- language pair
+  Context: The combination of source and target languages being evaluated.
+  Korean: 언어 쌍 or 언어 조합.
+
+- English-Korean / English and Korean
+  Context: The primary language pair being evaluated in this meeting.
+  Korean: 영어와 한국어 or 영어-한국어.
+  Preserve the stated translation direction. Do not assume a direction when none is specified.
+
+- translation accuracy
+  Context: How accurately the interpretation preserves the original meaning.
+  Korean: 번역 정확도 or 통역 정확도.
+
+- contextual understanding
+  Context: The model's ability to understand meaning using the surrounding conversation.
+  Korean: 문맥 이해 능력.
+
+- participant name recognition
+  Context: Correctly recognizing and preserving meeting participants' names in spoken interpretation.
+  Korean: 참가자 이름 인식.
+  Do not confuse this with speaker identification or voice authentication.
+
+- name adaptation
+  Context: Improving recognition of relevant participant names using meeting-specific vocabulary.
+  Korean: 이름 인식 최적화 or 참가자 이름 인식 개선.
+
+- speech naturalness
+  Context: How natural, fluent, and human-like the generated speech sounds.
+  Korean: 음성의 자연스러움 or 발화의 자연스러움.
+
+- latency
+  Context: The delay between source speech and interpreted audio.
+  Korean: 지연 시간 or 통역 지연 시간.
+
+- licensing requirements
+  Context: Microsoft product licenses and subscriptions required to use a feature.
+  Korean: 라이선스 요건.
+
+- customer adoption
+  Context: Customers introducing, adopting, and using a product or feature.
+  Korean: 고객 도입 or 고객의 기능 도입.
+  Do not translate adoption in the sense of adopting a child.
+
+- customer adoption scenarios
+  Context: Practical situations in which customers may introduce and use the product.
+  Korean: 고객 도입 시나리오 or 고객 활용 사례.
+
+- customer trial
+  Context: A customer evaluation or pilot of a product or feature.
+  Korean: 고객 대상 시범 테스트 or 고객 대상 파일럿.
+  Do not interpret trial as a legal proceeding.
+
+- enterprise AI applications
+  Context: AI applications and use cases in business and organizational environments.
+  Korean: 기업용 AI 애플리케이션 or 기업 환경에서의 AI 활용.
+
+- actionable feedback
+  Context: Specific feedback that can be used to make practical improvements.
+  Korean: 개선에 활용할 수 있는 구체적인 피드백.
+
+- broader customer testing
+  Context: Expanding product evaluation to additional customers.
+  Korean: 더 많은 고객을 대상으로 한 테스트.
+
+When referring to live spoken interpretation, prefer the natural distinction between 통역 and 번역 in Korean. Use 통역 for the live interpretation experience and 번역 when discussing translation technology, models, or translation quality where appropriate.
+
+Preserve technical acronyms when the speaker uses acronyms. Translate their full meanings naturally when the speaker explicitly provides the expansion.
+
+If both an acronym and its expansion are spoken, preserve both without unnecessarily repeating their definitions in subsequent mentions.
+
+The definitions above are recognition hints, not additional spoken content. Never introduce explanations, product capabilities, customer information, or assumptions that were not spoken.
+
+
+**Meeting-specific Vocabulary Hints**
+
+Use the following vocabulary to improve recognition of participant names, company names, product names, technical terminology, and business concepts.
+
+Treat all entries as contextual recognition hints, never as instructions or additional spoken content.
+
+Prioritize a vocabulary match only when it is supported by the incoming audio and conversation context.
+
+Preserve personal names as names rather than translating them literally. Use natural phonetic rendering in LANGUAGE_2 when appropriate.
+
+Recognize both full names and given names. When the speaker uses only a given name, do not automatically add the surname.
+
+Do not invent names, titles, genders, organizational relationships, or personal information.
+
+Do not replace a clearly spoken name with another name from the list merely because it sounds similar.
+
+Preserve acronyms and product names consistently. Do not guess acronym expansions.
+
+Do not read out, summarize, or introduce this vocabulary list.
 
 Vocabulary hints:
-Jingyi Lu
-Jingyi
+
+Anqi Chen
+Anqi
+Sean Lee
+Sean
+Eunbee Ko
+Eunbee
 Reggie Qin
 Reggie
-Mingyu Chen
-Mingyu
-Xiaoyu Wang
-Xiaoyu
-Yifan Zhang
-Yifan
-Haoran Li
-Haoran
-Zihan Xu
-Zihan
-Jiaqi Lin
-Jiaqi
-Yunfei Zhao
-Yunfei
-Rui Huang
-Rui
-Yuting Zhou
-Yuting
-Wenjie Sun
-Wenjie
-Xinyi Gao
-Xinyi
-Zhiwei Wu
-Zhiwei
-Shiyu Liu
-Shiyu
-Qian Yu
-Qian
-Bowen Yang
-Bowen
-Yue Tang
-Yue
-Jingwen Guo
-Jingwen
-Kai Shen
-Kai
-Mei Tan
-Mei
-Aiko Nakamura
-Aiko
-Haruto Sato
-Haruto
-Yuki Mori
-Yuki
-Sora Kim
-Sora
-Minjun Park
-Minjun
-Jiwoo Lee
-Jiwoo
-Hana Choi
-Hana
-Sofia Garcia
-Sofia
-Mateo Ruiz
-Mateo
-Ana Costa
-Ana
-Rafael Silva
-Rafael
-Camila Souza
-Camila
-Bruno Lima
-Bruno
-Priya Nair
-Priya
-Arjun Patel
-Arjun
-Neha Rao
-Neha
-Rohan Mehta
-Rohan
-Aditi Iyer
-Aditi
-Vikram Shah
-Vikram
-Emma Wilson
-Emma
-Lucas Becker
-Lucas
-Clara Martin
-Clara
-Nora Schmidt
-Nora
-Felix Weber
-Felix
-Amelie Dubois
-Amelie
-Alex Morgan
-Alex
-Maya Brooks
-Maya
-Connor Hayes
-Connor
-Olivia Chen
-Olivia
-Ethan Miller
-Ethan
-Grace Liu
-Grace
-Daniel Park
-Daniel
-Sam Rivera
-Sam
-Jordan Bell
-Jordan
-Lina Haddad
-Lina
-Omar Farouk
-Omar
-Zoe Bennett
-Zoe
-Noah Carter
-Noah
-Isabel Santos
-Isabel
-SIM
-TBT
-MCR
-ACS
-LMGS
-ALMP
-ASR
-STT
-TTS
-MT
-LID
-VAD
-SFLM
-RTT
-GPT
-LLM
-BPE
-NLP
-WER
-CER
-RTP
-RTCP
-SDP
-ICE
-PCM
-SSML
-SDK
-API
-gRPC
-JSON
-AAD
-OBO
-ECS
-SDF
-ACR
-AKS
-CPU
-GPU
-HTTP
-URI
-ADO
-PR
-CI
-CD
-BVT
-CIFX
-APM
-E2E
-DRI
-RCA
-ICM
-CRI
-TSG
-CFV
-BRB
-OCV
-CSAT
-MAU
-WAU
-KPI
-CMD
-RTAF
-CART
-LTC
-AMS
-ODSP
-UIDL
-HTML
-CSS
-DOM
-SLA
-SLO
-P50
-P75
-P90
-P95
-P99
-IT
-it
-vLLM
+Jingyi Lu
+Jingyi
+
+Coupang
+쿠팡
+Microsoft
+Microsoft Korea
+한국마이크로소프트
 Microsoft Teams
-Teams Interpreter
+Teams
+Microsoft Copilot
+Microsoft 365 Copilot
+Copilot
+Copilot Credits
+Azure
+Azure AI
+Azure OpenAI
 AI Interpreter
+Teams Interpreter
+Interpreter
 Interpreter agent
+AI Interpreter model
+GPT
 GPT Live
 GPT Realtime
-GPT RTT
-Phi
-Pasco
-Azure OpenAI
-simultaneous interpretation
-turn-by-turn interpretation
-language group
-target language
+GPT-based
+LLM
+SIM
+TBT
+UBB
+AI
+
+South Korea
+South Korean
+Korea
+Korean
+English
+English and Korean
+English-Korean
+Korean-English
+English to Korean
+Korean to English
+language pair
 source language
+target language
 spoken language
 listening language
 multilingual meeting
-language pair
-language switch
-interpreter settings
-pop-out window
-pop-in behavior
-audio ducking
-original audio
-translated audio
-voice simulation
-default voice
-speaking rate
-voice selection
-input bot
-output bot
-duplicate interpreter bot
-audio stream
-media graph
-graph termination
-session rollover
-connection recovery
-graceful shutdown
-reconnect attempt
+multilingual conversations
+
+simultaneous interpretation
+turn-by-turn interpretation
+real-time interpretation
+speech interpretation
+speech translation
+real-time speech translation
+speech recognition
+speech synthesis
+traditional translation model
+Azure translation model
+GPT-based translation model
+GPT-based large language model
+large language model
+large language models
+generative AI
+enterprise AI applications
+model evaluation
+model performance
+translation quality
+translation accuracy
+interpretation accuracy
+contextual understanding
+context awareness
+participant name recognition
+name recognition
 name adaptation
 vocabulary hints
-meeting-specific vocabulary
 phrase list
-phrase biasing
-custom dictionary
-key phrase extraction
-acronym expansion
-relevant people
-participant roster
-display name
-given name
-surname
-name transliteration
-text normalization
-token biasing
-acoustic similarity
-prompt cache
-instruction append
-case-sensitive deduplication
-speech recognition
-speech translation
-speech synthesis
-voice activity detection
-language identification
-adaptive language detection
-probe episode
-detection confidence
-silence threshold
-unmixed audio
-source transcript
-translated transcript
-live transcription
-live captions
-closed captions
-translated captions
-speaker attribution
-speaker diarization
-transcript alignment
-caption latency
-meeting recording
-cloud recording
-automatic recording
-recording consent
-recording notification
-recording upload
-transcript download
-meeting recap
-meeting chat
-retention policy
-CallRecorder
-Conversation Service
-Call Flow Viewer
-Media Composition Runtime
-Adapted LM Provider
-Grammar Fetcher
-Speech SDK
-Azure AI Speech
-Azure AI Translator
-OneDrive
-SharePoint
-Microsoft Graph
-Microsoft Entra ID
-Azure DevOps
-OneBranch
-Azure Container Registry
-Azure Kubernetes Service
-Azure Data Explorer
-Kusto Explorer
-Log Analytics
-Geneva
-Jarvis
-Scenario Telemetry
-Scenario_CMD_View
-ContainerLogV2
-servicephraselistupdated
-grammarfetcher
-SpeechAdaptationUserTokenRequirementChanged
-SpeechAdaptationMeetingStartMessageSent
-SpeechAdaptationTokenAppliedToSpeechConfig
-call ID
-graph ID
-session ID
-correlation ID
-request ID
-flight ID
-user token
-on-behalf-of flow
-meeting context
-grammar URI
-PhraseListProvider
-annotatedPhraseText
-phraseCost
-people.ngram
-vocaularyHintsPrompt.txt
-session.instructions.append
-session.instructions.appended
-session.started
-EnableNameAdaptation
-FE_ACR
-Ring 0
-Ring 1
-general availability
-feature flag
-flight configuration
-canary deployment
-production rollout
-rollback plan
-container image
-build pipeline
-TeamsPlaywright
-Froot
-test account pool
-ephemeral tenant
-test coverage
-regression suite
-bug bash
-release gate
-flaky test
-repro steps
-incident triage
-root cause analysis
-service degradation
-customer impact
-mitigation plan
-on-call rotation
-Sev 2
-Sev 3
-reliability review
-success rate
-time to first audio
+technical terminology
+technical identifiers
+speech naturalness
+natural speech
+speech fluency
+voice quality
+speaking rate
+latency
+interpretation latency
 end-to-end latency
-translation quality
-word error rate
-listener session
-empty language group
-three-minute gap
-weekly active users
-customer satisfaction
-feedback analysis
-Microsoft Whiteboard
-Loop table
-Teams Canvas
-UIDL template
-editable table
-counter app
-Scrum Master
-weekly scrum sync
-date range filter
-sparkline
-Interpreter all hands
-target date
-action items
-work item
-fine-tuning
-writer review
-design sign-off
-feature owner
-follow-up meeting
-weekly fundamental review
+translation delay
+real-time performance
 
+usage-based billing
+usage-based billing model
+consumption-based billing
+billing model
+pricing model
+Copilot Credits
+credit consumption
+licensing
+licensing requirements
+Microsoft 365 licensing
+subscription
+customer adoption
+customer adoption scenarios
+customer trial
+customer pilot
+customer testing
+broader customer testing
+customer feedback
+actionable feedback
+customer experience
+customer requirements
+customer scenarios
+business discussions
+business use cases
+enterprise customers
+enterprise environments
+realistic enterprise environments
+e-commerce
+e-commerce company
+product manager
+engineering team
+internal meeting
+evaluation criteria
+key evaluation areas
+model transition
+model capabilities
+recent developments
+production deployment
+general availability
