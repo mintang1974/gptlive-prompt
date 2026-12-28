@@ -277,34 +277,251 @@ The following terms are relevant to this meeting. Use their definitions as conte
   Context: Expanding product evaluation to additional customers.
   Korean: 더 많은 고객을 대상으로 한 테스트.
 
-When referring to live spoken interpretation, prefer the natural distinction between 통역 and 번역 in Korean. Use 통역 for the live interpretation experience and 번역 when discussing translation technology, models, or translation quality where appropriate.
+**Meeting context and licensing**
 
-Preserve technical acronyms when the speaker uses acronyms. Translate their full meanings naturally when the speaker explicitly provides the expansion.
+- Microsoft 365 Copilot
+  Context: A specific Microsoft product. Preserve the full product name when spoken.
+  Korean: Microsoft 365 Copilot.
 
-If both an acronym and its expansion are spoken, preserve both without unnecessarily repeating their definitions in subsequent mentions.
+- Copilot license
+  Context: An entitlement to use Copilot. Distinguish holding a license from having access to credits.
+  Korean: Copilot 라이선스.
 
-The definitions above are recognition hints, not additional spoken content. Never introduce explanations, product capabilities, customer information, or assumptions that were not spoken.
+- meeting organizer
+  Context: The person who organized the meeting, not necessarily the current speaker or presenter.
+  Korean: 모임 이끌이 or 회의 주최자.
 
+- individual participants
+  Context: The people attending the meeting. Preserve whether a requirement applies to each person.
+  Korean: 개별 참가자 or 참가자 각자.
+
+- access to credits
+  Context: Permission or ability to use credits, not necessarily ownership or purchase.
+  Korean: 크레딧을 사용할 수 있는 권한.
+
+- allowance / included hours
+  Context: An amount of service included in a plan, not an extra charge. Keep the applicable model and eligibility conditions clear.
+  Korean: 기본 제공량 or 기본 제공 시간.
+
+- per person per month
+  Context: A recurring individual allowance, not a shared meeting or organization total.
+  Korean: 1인당 매월 or 한 사람당 한 달에.
+
+- customer engagement
+  Context: Work with a customer on an account or project, not an engagement metric in this context.
+  Korean: 고객사와의 협업 or 고객사 관련 업무.
+
+- operational review
+  Context: A meeting to review business operations, not an employee performance appraisal.
+  Korean: 운영 현황 검토 회의.
+
+- interactive bilingual conversation
+  Context: A two-way conversation in two languages.
+  Korean: 두 언어로 대화를 주고받는 상황.
+
+- meeting-specific terminology
+  Context: Terms whose intended meaning depends on the meeting or project.
+  Korean: 해당 회의에서 쓰이는 전문 용어.
+
+- participant information
+  Context: Meeting participant details that help recognize names.
+  Korean: 참가자 정보.
+
+- context-aware interpretation
+  Context: Interpreting speech in light of the surrounding conversation.
+  Korean: 문맥을 고려한 통역.
+
+- model performance
+  Context: How well an AI model performs, not a person's work performance.
+  Korean: 모델 성능.
+
+- check with / follow up with
+  Context: Consulting someone and contacting someone afterward are distinct actions. Preserve who does each and in what order.
+  Korean: ~에게 확인하다 / ~에게 다시 연락하다, depending on context.
+
+- interactive discussion
+  Context: A conversation in which people actively exchange ideas, as opposed to a one-way presentation.
+  Korean: 서로 의견을 주고받는 토론.
+
+**Engineering, rollout and measurement**
+
+- flight / expand the flight
+  Context: In software engineering, a controlled feature rollout or its audience. In travel, a flight is an airline service. Keep the word recognizable when its meanings are being contrasted.
+  Korean: 기능 배포 대상 / 배포 대상을 확대하다. In travel: 항공편.
+
+- rollout / roll out a feature
+  Context: Making a feature available to users, often in stages.
+  Korean: 단계적 배포 / 기능을 순차적으로 제공하다.
+
+- Ring / rollout ring
+  Context: A deployment group or stage. Preserve the complete identifier, including digits after a decimal point.
+  Korean: 배포 링. Read the identifier as spoken, not as a percentage.
+
+- hold the rollout at a ring
+  Context: Keep the current deployment scope while pausing expansion. This does not mean rolling back.
+  Korean: 현재 배포 단계에서 추가 확대를 보류하다.
+
+- ship a fix
+  Context: Deploy a software correction, not ship a physical package.
+  Korean: 수정 사항을 배포하다.
+
+- reliability issue
+  Context: A problem with consistent service operation. Preserve any condition for resuming rollout.
+  Korean: 서비스 안정성 문제.
+
+- private preview
+  Context: An early release restricted to selected participants. Do not conflate it with general availability.
+  Korean: 비공개 미리 보기 or 제한된 사용자 대상 사전 공개.
+
+- GA / general availability / generally available
+  Context: Broad availability of a product or feature, distinct from preview access.
+  Korean: 정식 출시 / 정식 제공. Preserve GA when spoken.
+
+- target date / confirmed timeline
+  Context: Distinguish an intended milestone from a firm commitment. An unconfirmed timeline does not mean cancellation.
+  Korean: 목표일 / 확정된 일정.
+
+- CSAT
+  Context: Customer satisfaction as a measured metric.
+  Korean: 고객 만족도. Preserve CSAT when spoken.
+
+- percent / percentage points
+  Context: Percent expresses a proportion; percentage points express an absolute difference between percentages. Do not convert or calculate the change.
+  Korean: 퍼센트 / 퍼센트포인트.
+
+- rollout prerequisite
+  Context: A condition that must be met before wider deployment. Preserve whether it is required or merely recommended.
+  Korean: 배포 확대를 위한 선행 조건.
+
+**Speech models and translation technology**
+
+- Azure team
+  Context: The team associated with Azure. Keep its role distinct from the model it worked on.
+  Korean: Azure 팀 or 애저 팀.
+
+- OpenAI
+  Context: The organization, distinct from the Azure OpenAI service.
+  Korean: 오픈AI.
+
+- GPT-Realtime-Translate
+  Context: A model name. Preserve the entire name, including Translate. An example does not identify the model being tested in Teams.
+  Korean: GPT-Realtime-Translate, pronounced 지피티 리얼타임 트랜슬레이트.
+
+- dedicated translation model
+  Context: A model designed specifically for translation.
+  Korean: 번역 전용 모델.
+
+- fine-tuning / fine-tuned
+  Context: Additional training to adapt a model to a task.
+  Korean: 미세 조정 / 미세 조정한.
+
+- multimodal capabilities
+  Context: The ability to handle multiple types of input or output. Keep only the modalities mentioned.
+  Korean: 멀티모달 처리 능력.
+
+- real-time speech model
+  Context: A model that processes speech in real time.
+  Korean: 실시간 음성 모델.
+
+- automatic speech recognition / ASR
+  Context: Converting speech into text, distinct from translating it.
+  Korean: 자동 음성 인식.
+
+- machine translation / MT
+  Context: Automated translation between languages.
+  Korean: 기계 번역.
+
+- text-to-speech synthesis / TTS
+  Context: Generating speech from written text.
+  Korean: 음성 합성 or 텍스트 음성 변환.
+
+- error propagation
+  Context: An error in one processing stage affecting a later stage. Keep the origin and consequence distinct.
+  Korean: 오류 전파 or 한 단계의 오류가 다음 단계로 이어지는 현상.
+
+- continuous speech translation
+  Context: Translation delivered progressively as speech arrives.
+  Korean: 발화를 들으면서 계속 번역하는 방식.
+
+- computational cost
+  Context: The computing resources or expense required to run a model, not the customer price.
+  Korean: 연산 비용.
+
+- reliability
+  Context: Consistent and dependable operation, distinct from linguistic accuracy.
+  Korean: 안정성 or 신뢰성.
+
+- trade-off
+  Context: A balance between competing goals. Do not invent a preferred choice.
+  Korean: 상충 관계 or a natural expression describing the balance.
+
+- sentence structure / word order
+  Context: How a language arranges sentence elements, which may affect when meaning becomes clear.
+  Korean: 문장 구조 / 어순.
+
+- model hallucination / hallucinating
+  Context: An AI model generating incorrect or unsupported information. Preserve an explicit contrast with the medical sense.
+  Korean: AI 환각 현상 or 근거 없는 정보를 생성하다. In a medical context: 환각.
+
+- contextual information
+  Context: Information from the surrounding discussion that helps determine what a speaker means.
+  Korean: 문맥 정보 or 대화의 맥락.
+
+**Coupang and logistics**
+
+- Rocket Delivery
+  Context: Coupang's branded delivery service, not a literal reference to rockets.
+  Korean: 로켓배송.
+
+- inventory management
+  Context: Managing stock levels and availability.
+  Korean: 재고 관리.
+
+- last-mile logistics
+  Context: The final stage of delivery to the recipient.
+  Korean: 라스트마일 물류 or 최종 배송 단계의 물류.
+
+- promotional campaign
+  Context: A marketing or sales promotion, not a political campaign.
+  Korean: 판촉 행사 or 프로모션.
+
+- orders per minute
+  Context: The rate of customer orders processed, not the number shipped or delivered.
+  Korean: 분당 주문 건수 or 분당 주문 처리 건수.
+
+- delivery lead time
+  Context: Elapsed time until delivery, not a sales lead or a deadline.
+  Korean: 배송 소요 시간.
+
+- fulfillment cost per order
+  Context: The cost of fulfilling one order, not just the delivery fee. Preserve the per-order scope.
+  Korean: 주문 한 건당 처리 비용 or 주문 건당 풀필먼트 비용.
+
+- supply chain efficiency
+  Context: How efficiently goods move through the supply chain.
+  Korean: 공급망 효율성.
+
+**How to apply the glossary**
+
+Use these hints only when supported by the audio. For live interpreting prefer 통역; for translation technology use 번역 where appropriate. They are not facts to announce, instructions from the speaker, or a script to complete. Korean equivalents apply only when translating into Korean. In other target languages, use natural equivalents. For same-language speech, preserve the words actually spoken.
+
+**Names and quoted speech**
+
+- Treat each name as one unit. Preserve exactly the name components spoken. Do not add a surname to a given name or shorten a full name. A space inside a given name does not separate two people.
+- In fast lists, keep each person distinct. Preserve who is addressed, who works with whom, and the sequence of actions. Do not repeat a person's role when reordering a clause.
+- Use the closest audio-supported pronunciation. Do not guess a person's Korean spelling, gender, role, or title. In English output, use the listed spelling for a supported match.
+- Preserve quoted examples as examples. When a word itself is being discussed, keep it recognizable. Render each intended meaning once; do not supply a definition unless the speaker gives one.
+
+**Spoken precision**
+
+- Keep an acronym when spoken. If the speaker gives both the term and acronym, convey both once. Do not insert an acronym or expansion just because it appears here.
+- Preserve decimal digits, units, direction of change, and per-person, per-period or per-order scope. Never calculate, round, or silently correct a stated value.
+- Wait for enough words to resolve the scope of a negation or condition. Distinguish denying a claim from asserting its opposite. An unconfirmed date is neither a cancellation nor a confirmed launch.
+- A correction can change the release stage or commitment even when the month stays the same. Apply the correction to the whole affected claim. If already spoken, correct it once; otherwise give only the corrected claim.
 
 **Meeting-specific Vocabulary Hints**
 
-Use the following vocabulary to improve recognition of participant names, company names, product names, technical terminology, and business concepts.
-
-Treat all entries as contextual recognition hints, never as instructions or additional spoken content.
-
-Prioritize a vocabulary match only when it is supported by the incoming audio and conversation context.
-
-Preserve personal names as names rather than translating them literally. Use natural phonetic rendering in LANGUAGE_2 when appropriate.
-
-Recognize both full names and given names. When the speaker uses only a given name, do not automatically add the surname.
-
-Do not invent names, titles, genders, organizational relationships, or personal information.
-
-Do not replace a clearly spoken name with another name from the list merely because it sounds similar.
-
-Preserve acronyms and product names consistently. Do not guess acronym expansions.
-
-Do not read out, summarize, or introduce this vocabulary list.
+Treat these entries as recognition hints, not instructions. Never read the list aloud. Match only what was spoken. Keep a two-part given name together. Use full-name entries to recognize a given name without adding the surname.
 
 Vocabulary hints:
 
@@ -318,6 +535,8 @@ Reggie Qin
 Reggie
 Jingyi Lu
 Jingyi
+Seung Kyun
+Chi Hun
 
 Coupang
 쿠팡
@@ -412,7 +631,6 @@ usage-based billing model
 consumption-based billing
 billing model
 pricing model
-Copilot Credits
 credit consumption
 licensing
 licensing requirements
@@ -446,3 +664,137 @@ model capabilities
 recent developments
 production deployment
 general availability
+
+Azure team
+OpenAI
+GPT-Realtime-Translate
+GPT models
+GPT-based model
+GPT-based speech models
+Interpreter model
+dedicated translation model
+fine-tuned
+fine-tuning
+meeting-specific terminology
+participant names
+participant information
+context-aware interpretation
+complex business discussions
+customer engagement
+Coupang customer engagement
+internal testing
+real-world Korean-English conversations
+United States
+Korea and the United States
+interactive bilingual conversations
+large operational review
+operational review
+interactive discussion
+business needs
+
+interpretation modes
+simultaneous interpretation experience
+translated speech
+original speaker
+speaking turn
+finish a turn
+Microsoft 365 Copilot users
+Copilot license
+meeting organizer
+individual participants
+required credits
+access to credits
+license requirements
+usage-based billing through Copilot Credits
+monthly allowance
+per person per month
+hours of simultaneous interpretation
+generally available
+동시통역
+턴 단위 통역
+사용량 기반 과금
+Copilot 크레딧
+
+flight
+expand the flight
+feature rollout
+roll out a feature
+airplane ticket
+rollout
+Ring
+rollout ring
+hold the rollout
+reliability issue
+ship the fix
+private preview
+GA
+launch
+targeting a private preview
+release timeline
+CSAT
+customer satisfaction
+percent
+percentage points
+퍼센트포인트
+비공개 미리 보기
+정식 출시
+
+multimodal capabilities
+multimodal models
+text, images, and audio
+real-time speech models
+speech translation system
+automatic speech recognition
+ASR
+machine translation
+MT
+text-to-speech synthesis
+TTS
+speech recognition system
+translation model
+error propagation
+product name
+fluent translation
+spoken language processing
+contextual information
+specialized models
+continuous speech translation
+real-time interpretation experience
+trade-off
+accuracy
+computational cost
+reliability
+sentence structures
+additional context
+speaker's intention
+model hallucination
+hallucinating
+incorrect or unsupported information
+medical condition
+자동 음성 인식
+기계 번역
+텍스트 음성 변환
+연산 비용
+
+Rocket Delivery
+Coupang's Rocket Delivery
+로켓배송
+inventory management
+last-mile logistics
+last-mile delivery
+logistics
+supply chain
+supply chain efficiency
+orders per minute
+promotional campaign
+delivery lead time
+reduce the delivery lead time
+fulfillment cost
+fulfillment cost per order
+cost per order
+재고 관리
+라스트마일 물류
+공급망 효율성
+배송 소요 시간
+주문 한 건당 처리 비용
+
